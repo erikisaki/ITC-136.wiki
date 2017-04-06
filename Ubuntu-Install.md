@@ -1,0 +1,1 @@
+This document is how to install Ubuntu on a VM.
