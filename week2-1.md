@@ -9,9 +9,27 @@
    * Linux: A clone of Unix
    * GNU: cat; ls; grep (open source)
    * BSD Kernel vs Linux Kernel
-      * Debian -> Ubuntu: extremely user friendly for Linux (canonical) "Militantly free tech support"
+      * Debian -> Ubuntu: extremely user friendly for Linux (cononical) "Militantly free tech support"
       * Red Hat: is licensed. -> Centos(For server); Fedora
       * SuSE: desktop and server integration. Open source : opensuse
       * BSD: incredibly sucure. Security-centric. BSD Jails
       * Android: Linux Kernel
       * OSX: BSD 
+   * Difference between bash and GUN tools installed in a Linux
+
+3. Package Managment
+   * zypper install XXXX (e.g.SUSE; OpenSUSE)  -RPM
+   * apt-get install XXXX (e.g. Debian; Ubuntu)  - .DEB
+   * yum install XXXX  (e.g.Red Hat; Fedora; Centos)  -RPM
+   * zypper, apt-get, yum: interact with package and Repos, AKA package managers.
+
+4. Embedded System
+   * Android (smart phones)
+   * ios (smart phones/tablets/watch)
+   * Rocu (TV box)
+   * Romba
+   * Calculator
+   * SurveilanceCamera
+   * Thermastat
+   * Home Sercuity
+   * ......
