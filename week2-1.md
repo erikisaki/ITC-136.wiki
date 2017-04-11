@@ -1,7 +1,7 @@
 1. Purpose of an OS
    * Hardware (motherboard; ram; cpu; disk; monitor)/OS (drivers; system calls, "library")/APP/User-interface
-   *Kernel
-   *Micro Kernel(Linux) vs Monolithic Kernel
+   * Kernel
+   * Micro Kernel(Linux) vs Monolithic Kernel
 
 2. History of Unix/Linux/BSD
    *Unix: Created by Bell labs. Monopoly
