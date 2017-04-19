@@ -1,4 +1,4 @@
-Based on the license below, what we can do:
+Based on the GNU General public license version 3, what I can do:
 1. The project can be used for: private, commercial and patent use.
 2.  
 
