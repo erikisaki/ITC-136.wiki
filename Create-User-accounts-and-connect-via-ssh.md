@@ -6,7 +6,7 @@ Create new user:
 3. set password
 ![](https://github.com/erikisaki/ITC-136/blob/master/Screenshot%20(18).png?raw=true)
 4. set account then type 'y'
-https://github.com/erikisaki/ITC-136/blob/master/Screenshot%20(19).png?raw=true
+![](https://github.com/erikisaki/ITC-136/blob/master/Screenshot%20(19).png?raw=true)
 5. new user has been created
 ![](https://github.com/erikisaki/ITC-136/blob/master/Screenshot%20(21).png?raw=true)
 6. try to login
