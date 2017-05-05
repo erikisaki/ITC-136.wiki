@@ -11,3 +11,13 @@ https://github.com/erikisaki/ITC-136/blob/master/Screenshot%20(19).png?raw=true
 ![](https://github.com/erikisaki/ITC-136/blob/master/Screenshot%20(21).png?raw=true)
 6. try to login
 ![](https://github.com/erikisaki/ITC-136/blob/master/Screenshot%20(22).png?raw=true)
+
+Connect via ssh
+1. open PuTTY and enter IP address
+![](https://github.com/erikisaki/ITC-136/blob/master/Screenshot%20(12).png?raw=true) 
+2. click 'yes'
+![](https://github.com/erikisaki/ITC-136/blob/master/Screenshot%20(13).png?raw=true)
+3. enter user name and password
+![](https://github.com/erikisaki/ITC-136/blob/master/Screenshot%20(14).png?raw=true)
+4. finished
+![](https://github.com/erikisaki/ITC-136/blob/master/Screenshot%20(15).png?raw=true)
