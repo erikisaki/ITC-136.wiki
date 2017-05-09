@@ -21,3 +21,8 @@ Connect via ssh
 ![](https://github.com/erikisaki/ITC-136/blob/master/Screenshot%20(14).png?raw=true)
 4. finished
 ![](https://github.com/erikisaki/ITC-136/blob/master/Screenshot%20(15).png?raw=true)
+
+My groupmates
+![](https://github.com/erikisaki/ITC-136/blob/master/Capture01.PNG?raw=true) 
+![](https://github.com/erikisaki/ITC-136/blob/master/Capture02.PNG?raw=true)
+![](https://github.com/erikisaki/ITC-136/blob/master/Capture03.PNG?raw=true)
