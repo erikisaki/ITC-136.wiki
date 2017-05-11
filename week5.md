@@ -12,7 +12,6 @@ password
 
   
     1  sudo su
-    2  sudo se
     3  whoami
     4  ps aux
     5  ps aux | more
