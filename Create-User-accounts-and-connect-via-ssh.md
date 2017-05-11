@@ -15,6 +15,9 @@ Create new user:
 6. try to login
 ![](https://github.com/erikisaki/ITC-136/blob/master/Screenshot%20(22).png?raw=true)
 
+Connect from command line
+![](https://github.com/erikisaki/ITC-136/blob/master/Capture.PNG?raw=true)
+
 Connect via ssh
 1. open PuTTY and enter IP address
 ![](https://github.com/erikisaki/ITC-136/blob/master/Screenshot%20(12).png?raw=true) 
