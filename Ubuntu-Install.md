@@ -15,4 +15,5 @@ change startup memory to '4096'
 ![](https://github.com/erikisaki/ITC-136/blob/master/Screenshot%20(7).png?raw=true)
 Browse image-file, find the location of the download file
 ![](https://github.com/erikisaki/ITC-136/blob/master/Screenshot%20(8).png?raw=true)
+Review and finish
 ![](https://github.com/erikisaki/ITC-136/blob/master/Screenshot%20(9).png?raw=true)
