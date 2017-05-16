@@ -22,7 +22,7 @@ Lab: User Administration
    # echo "welcome" >> welcome.text
    # adduser 
    ......
-   under skel, create any file will copied to the home dir of every new user create
+   skel is the default folder that create any file in it will copied to the home dir of every new user create
 8. If you wanted a script to execute each time a user logged in, where would you put it?
    # cd /etc/skel
    # vim .profile
