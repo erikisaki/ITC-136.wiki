@@ -1,0 +1,19 @@
+1. create a new file 
+![](https://github.com/erikisaki/ITC-136/blob/master/vim-createfile.PNG?raw=true)
+
+2. edit the file
+first line is to call bash
+![](https://github.com/erikisaki/ITC-136/blob/master/vim-editfile.PNG?raw=true)
+
+3. make the file executable
+use chmod +x
+![](https://github.com/erikisaki/ITC-136/blob/master/vim-excutable.PNG?raw=true)
+
+4. open file by typing in its name
+![](https://github.com/erikisaki/ITC-136/blob/master/vim-openfile.PNG?raw=true)
+
+5. modify the file --- change text/bg color
+![](https://github.com/erikisaki/ITC-136/blob/master/vim-changecolor.PNG?raw=true)
+[color reference](http://misc.flogisoft.com/bash/tip_colors_and_formatting)
+
+
