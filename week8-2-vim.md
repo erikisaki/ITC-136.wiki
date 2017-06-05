@@ -18,4 +18,5 @@ use chmod +x
 
 6. add icon to this stats file
 ![](https://github.com/erikisaki/ITC-136/blob/master/vim-addicon.PNG?raw=true)
+[stats.desktop](https://github.com/erikisaki/ITC-136/blob/master/stats.desktop)
 
