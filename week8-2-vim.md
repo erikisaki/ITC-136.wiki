@@ -16,7 +16,7 @@ use chmod +x
 ![](https://github.com/erikisaki/ITC-136/blob/master/vim-changecolor.PNG?raw=true)
 [color reference](http://misc.flogisoft.com/bash/tip_colors_and_formatting)
 
-6. create a new file, to add icon to the stats file
+6. create a new file, to add icon to the stats file. Make sure the path is correct
 ![](https://github.com/erikisaki/ITC-136/blob/master/vim-addicon.PNG?raw=true)
 [stats.desktop](https://github.com/erikisaki/ITC-136/blob/master/stats.desktop)
 
