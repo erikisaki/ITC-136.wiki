@@ -16,4 +16,6 @@ use chmod +x
 ![](https://github.com/erikisaki/ITC-136/blob/master/vim-changecolor.PNG?raw=true)
 [color reference](http://misc.flogisoft.com/bash/tip_colors_and_formatting)
 
+6. add icon to this stats file
+![](https://github.com/erikisaki/ITC-136/blob/master/vim-addicon.PNG?raw=true)
 
