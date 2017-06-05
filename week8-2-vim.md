@@ -1,4 +1,4 @@
-1. create a new file 
+1. create a new file in root
 ![](https://github.com/erikisaki/ITC-136/blob/master/vim-createfile.PNG?raw=true)
 
 2. edit the file
